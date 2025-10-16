@@ -1,9 +1,23 @@
 function Header(){
-    return(
-        <>
-        <h5>This is Header Component</h5>
-        </>
-    )
+    return (
+      <>
+        <div style={style.container}>
+          <h5>This is Header Component</h5>
+        </div>
+      </>
+    );
 }
+const style = {
+  container: {
+    backgroundColor: "#1d293d",
+    height: "50px",
+    marginBottom: "28px",
+    color: "white",
+    textAlign: "center",
+    display: "flex",
+    justifyContent: "center",
+    alignItems: "center",
+  },
+};
 
 export default Header
