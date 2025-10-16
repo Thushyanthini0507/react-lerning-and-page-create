@@ -9,12 +9,14 @@ function App() {
 
   return (
     <>
-    <Header />
-    <Home />
-    <About />
-    <Contect />
-    <Footer />
+      <div className="main">
+        <Header />
+        <Home />
+        <About />
+        <Contect />
+        <Footer />
+      </div>
     </>
-  )
+  );
 }
 export default App

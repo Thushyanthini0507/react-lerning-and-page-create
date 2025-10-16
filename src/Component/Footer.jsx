@@ -1,7 +1,7 @@
 function Footer() {
   return (
     <>
-      <div className="main">This is Footer Component</div>
+      <h5>This is Footer Component</h5>
     </>
   );
 }

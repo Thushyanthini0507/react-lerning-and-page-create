@@ -1,7 +1,7 @@
 function Contect() {
   return (
     <>
-      <div className="main">This is Contect page</div>
+      <h5>This is Contect page</h5>
     </>
   );
 }

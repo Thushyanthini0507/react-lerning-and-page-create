@@ -1,7 +1,7 @@
 function About() {
   return (
     <>
-      <div className="main">This is About page</div>
+      <h5>This is About page</h5>
     </>
   );
 }

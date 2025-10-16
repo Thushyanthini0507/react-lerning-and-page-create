@@ -1,7 +1,7 @@
 function Home() {
   return (
     <>
-      <div className="main">This is Home page</div>
+      <h5>This is Home page</h5>
     </>
   );
 }

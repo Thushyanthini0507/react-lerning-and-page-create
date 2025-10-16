@@ -1,7 +1,7 @@
 function Header(){
     return(
         <>
-        <div className="main">This is Header Component</div>
+        <h5>This is Header Component</h5>
         </>
     )
 }
