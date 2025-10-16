@@ -1,8 +1,12 @@
+import { Link } from "react-router-dom";
+
 function Header(){
     return (
       <>
         <div style={style.container}>
-          <h5>This is Header Component</h5>
+          <h5>
+            <Link to="/">This is Header Component</Link>
+          </h5>
         </div>
       </>
     );
